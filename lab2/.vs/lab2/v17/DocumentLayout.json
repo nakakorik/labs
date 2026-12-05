@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\labs\\lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\archer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\moveable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\moveable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\fort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\fort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\movinghouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\movinghouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|A:\\labs\\lab2\\lab2\\attacker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\attacker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|a:\\labs\\lab2\\lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A356D1C-978F-46C7-A3B6-3007C13B260D}|lab2\\lab2.csproj|solutionrelative:lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Fort.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\Fort.cs",
+              "RelativeDocumentMoniker": "lab2\\Fort.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\Fort.cs",
+              "RelativeToolTip": "lab2\\Fort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T22:08:16.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovingHouse.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\MovingHouse.cs",
+              "RelativeDocumentMoniker": "lab2\\MovingHouse.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\MovingHouse.cs",
+              "RelativeToolTip": "lab2\\MovingHouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T22:09:53.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Building.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\Building.cs",
+              "RelativeDocumentMoniker": "lab2\\Building.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\Building.cs",
+              "RelativeToolTip": "lab2\\Building.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T22:06:53.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "moveable.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\moveable.cs",
+              "RelativeDocumentMoniker": "lab2\\moveable.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\moveable.cs",
+              "RelativeToolTip": "lab2\\moveable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T22:00:03.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Attacker.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\Attacker.cs",
+              "RelativeDocumentMoniker": "lab2\\Attacker.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\Attacker.cs",
+              "RelativeToolTip": "lab2\\Attacker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T21:58:30.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Archer.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\Archer.cs",
+              "RelativeDocumentMoniker": "lab2\\Archer.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\Archer.cs",
+              "RelativeToolTip": "lab2\\Archer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T21:56:53.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\Unit.cs",
+              "RelativeDocumentMoniker": "lab2\\Unit.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\Unit.cs",
+              "RelativeToolTip": "lab2\\Unit.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T21:51:15.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameObject.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\GameObject.cs",
+              "RelativeDocumentMoniker": "lab2\\GameObject.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\GameObject.cs",
+              "RelativeToolTip": "lab2\\GameObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T21:39:49.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "A:\\labs\\lab2\\lab2\\Program.cs",
+              "RelativeDocumentMoniker": "lab2\\Program.cs",
+              "ToolTip": "A:\\labs\\lab2\\lab2\\Program.cs",
+              "RelativeToolTip": "lab2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T21:18:54.238Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
