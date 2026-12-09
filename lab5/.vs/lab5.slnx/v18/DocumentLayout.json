@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Il\\source\\repos\\lab5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|c:\\users\\il\\source\\repos\\lab5\\lab5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|solutionrelative:lab5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|c:\\users\\il\\source\\repos\\lab5\\lab5\\bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|solutionrelative:lab5\\bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|c:\\users\\il\\source\\repos\\lab5\\lab5\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|solutionrelative:lab5\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|c:\\users\\il\\source\\repos\\lab5\\lab5\\proxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E9B85DE-1F82-4DED-81D6-29293DAE2CC7}|lab5\\lab5.csproj|solutionrelative:lab5\\proxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "bridge.cs",
+              "DocumentMoniker": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\bridge.cs",
+              "RelativeDocumentMoniker": "lab5\\bridge.cs",
+              "ToolTip": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\bridge.cs",
+              "RelativeToolTip": "lab5\\bridge.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAHMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:56:31.459Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Adapter.cs",
+              "DocumentMoniker": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\Adapter.cs",
+              "RelativeDocumentMoniker": "lab5\\Adapter.cs",
+              "ToolTip": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\Adapter.cs",
+              "RelativeToolTip": "lab5\\Adapter.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA5wCoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:21:02.094Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Proxy.cs",
+              "DocumentMoniker": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\Proxy.cs",
+              "RelativeDocumentMoniker": "lab5\\Proxy.cs",
+              "ToolTip": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\Proxy.cs",
+              "RelativeToolTip": "lab5\\Proxy.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwD4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:18:45.008Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\Program.cs",
+              "RelativeDocumentMoniker": "lab5\\Program.cs",
+              "ToolTip": "C:\\Users\\Il\\source\\repos\\lab5\\lab5\\Program.cs",
+              "RelativeToolTip": "lab5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T13:36:06.441Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
